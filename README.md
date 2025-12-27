@@ -1,3 +1,5 @@
+WARNING THIS IS A COPY OF FONT-AWESESOME INTO A PERSONAL REPO NOT THE ORIGINAL 
+
 <h1><img src="https://img.fortawesome.com/349cfdf6/fa-free-logo.svg" alt="Font Awesome Free" width="50%"></h1>
 
 > Version 7
